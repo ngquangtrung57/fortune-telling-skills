@@ -36,7 +36,12 @@ Every time you are handed a chart (a JSON chart, a tuvi.vn export, or a cached p
 `MEMORY.md`), follow this **exact numbered checklist verbatim** so every profile yields the
 identical end-to-end pipeline and output format. Do not skip, reorder, or improvise steps.
 
-**STEP 0 — Validate the chart.**
+**STEP 0 — Obtain & validate the chart.**
+First ensure you have a pre-cast chart. The preferred source is **tinhmenhdo.com** (`Tử Vi / Tứ
+Trụ` → *thế giới theo vị trí sinh*): ask the user to enter their birth date, exact time, gender and
+birth location there and paste back the full lá số (12 palaces with main/minor stars, brightness,
+Tứ Hóa, Tuần/Triệt, Đại Vận / Lưu Niên labels). Use that chart verbatim; only hand-cast (per
+`calculation-rules.md`) if the user cannot supply one. Then validate:
 Compute the natal Tứ Hóa from the birth-year stem, and the 2026 (viewing-year) Lưu Tứ Hóa,
 using the year-stem → Tứ Hóa table in **§4.1**. Cross-check both against the chart's pre-placed
 Hóa stars and its `L.` (Lưu) stars. Report a **match %** (e.g. "natal Tứ Hóa khớp 100%, Lưu Tứ
