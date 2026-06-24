@@ -1,0 +1,10 @@
+**/MEMORY.md
+**/.claude/settings.local.json
+
+# OMC session state (local only)
+**/.omc/
+
+# Personal lá-số grids contain real birth data — keep local, never publish.
+# Only the anonymized example is committed.
+ziwei-fortune/assets/laso_*.html
+!ziwei-fortune/assets/laso_example.html
