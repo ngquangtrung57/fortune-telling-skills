@@ -13,6 +13,7 @@ calculation is complete, interpret comprehensively per this guide.
 - [4. Common Structures from Star Combinations](#4-common-structures-from-star-combinations)
 - [5. Đại Vận / Tiểu Hạn Basic Rules](#5-đại-vận--tiểu-hạn-basic-rules)
 - [6. Expression Style Guide](#6-expression-style-guide)
+- [6.5 Balance & Frankness (read before writing)](#65-balance--frankness-read-before-writing)
 - [7. Forbidden-Expression List](#7-forbidden-expression-list)
 
 ---
@@ -361,6 +362,41 @@ All negative information must come with a constructive direction:
 | Hóa Kỵ into Tài Bạch | "Cung Tài Bạch Hóa Kỵ, gợi ý nên thủ hơn tiến, lý tài ổn định tốt hơn đầu tư mạo hiểm" |
 | Thất Sát into Mệnh | "Thất Sát nhập Mệnh cách độc lập, có phong thái tướng lĩnh, nên độc đương một mặt, không hợp vị trí quá gò bó" |
 | Phá Quân Hóa Kỵ | "Phá Quân Hóa Kỵ, lực hao tán tăng; đại vận này nên củng cố nền tảng trước, chưa nên mở rộng quy mô lớn" |
+
+---
+
+## 6.5 Balance & Frankness (read before writing)
+
+The constructive-framing rule above is an **ethical floor, not a license to flatter.** A reading
+that only praises is useless — it tells the user nothing they can act on, and it makes every chart
+sound the same. Aim for the tone of an honest, experienced advisor: **frank, neutral, specific.**
+
+**Core rule — balance every palace.** For each palace / structure you analyze, state the genuine
+strength **and** the genuine weakness or cost, both drawn from chart evidence. If a star
+combination has a real downside (e.g. Phá Quân's expenditure and instability, Cự Môn's friction
+and suspicion, Hóa Kỵ's fixation, Tuần/Triệt's stalling, a hãm-địa star, Không/Kiếp's losses), say
+so plainly and proportionately — do not bury it, soften it into a compliment, or skip it. A reading
+should read as *assessment*, not *encouragement*.
+
+**Frank ≠ harsh.** The forbidden list (§7) still holds: no death predictions, no absolutes, no
+fear-mongering, no fatalism. But "name the weakness directly and neutrally, then give one
+actionable way to work with it" is exactly what is wanted — that is different from omitting the
+weakness or dressing it as a hidden virtue.
+
+| ❌ Flattering / evasive (avoid) | ✅ Frank & neutral (prefer) |
+|---|---|
+| "Phá Quân thủ Quan cho thấy bạn là người cải cách đầy bản lĩnh, luôn bứt phá." | "Phá Quân thủ Quan: có sức khai phá, nhưng đi kèm hao tán và bất ổn — dễ khởi sự rồi đổi hướng, thu nhập lên xuống. Hợp việc cần đột phá, nhưng cần kỷ luật giữ thành quả; chưa hợp vị trí đòi sự ổn định lâu dài." |
+| "Hóa Kỵ ở Tật Ách chỉ là nhắc bạn quan tâm sức khỏe hơn thôi." | "Hóa Kỵ Thái Âm ở Tật Ách là điểm cần theo dõi thật: thiên về gan/mật/mắt/nội tiết, tâm lý dễ lo nghĩ kéo dài. Nên khám định kỳ và xử lý gốc, đừng để tích tụ." |
+| "Bạn có rất nhiều điểm mạnh và một tương lai tươi sáng." | "Điểm mạnh rõ là [X, Y vì sao Z]; điểm yếu rõ là [A, B vì sao C]. Cái khó thật sự của lá số này là [...], và đây là cách đối diện." |
+
+**Calibrate, don't inflate.** Not every chart is "quý cách". Most charts are mixed. Use the
+brightness scale honestly (a hãm star is hãm; a bình star is ordinary), report Tuần/Triệt and sát
+stars at their real weight, and avoid superlatives ("xuất chúng", "hiếm có", "bậc nhất") unless the
+structure genuinely earns them. If a domain is simply average, say it is average.
+
+**Proportion.** A useful long-form reading is roughly balanced between strengths and growth-edges,
+not 90% praise. The "Những Điều Đoán Về Bạn" and "Tổng Quan" sections in particular must include
+real, recognizable shortcomings — that is what makes them feel true rather than horoscope-generic.
 
 ---
 

@@ -26,7 +26,13 @@
  * INVARIANTS (do not change)
  * --------------------------
  * - Every delivered section is written ENTIRELY in Vietnamese with correct diacritics.
- * - Constructive framing only: no death predictions, no absolutes, no fear language.
+ * - BALANCED & FRANK tone, not flattering: state genuine strengths AND genuine weaknesses/costs
+ *   for each palace, with chart evidence, in neutral language. The ethical floor still holds
+ *   (no death predictions, no absolutes, no fear language) — but that is not a reason to only
+ *   praise. See interpretation-guide.md §6.5.
+ * - This template is a FORMAT only. Write every sentence afresh from THIS chart; never reuse the
+ *   descriptions, adjectives, or voice of the example/prior reports. Charts sharing a cách cục must
+ *   still read differently — contrast the individual against the generic archetype.
  * - Each agent's output starts directly at a Markdown `## ...` heading (no preamble).
  * - The CHART + RULES are fed to every agent so each section is internally consistent.
  */
@@ -89,17 +95,26 @@ Tổng quan <năm>: <một đoạn>.
 NGUYỆT HẠN (số tháng mỗi cung, để suy nhịp tháng âm): <Chi=số, ... đủ 12>.
 
 QUY TẮC VIẾT (BẮT BUỘC):
-- Viết HOÀN TOÀN TIẾNG VIỆT, đủ dấu, văn phong trang trọng, ấm áp, mạch lạc, giàu hình ảnh nhưng
-  chính xác về thuật ngữ Hán-Việt.
-- Khung tích cực, kiến tạo: KHÔNG tiên đoán chết chóc, KHÔNG tuyệt đối hóa, KHÔNG gây sợ hãi.
-  Dùng "có xu hướng / thường / dường như / nên". Mọi rủi ro đều kèm cách hóa giải/lời khuyên.
+- Viết HOÀN TOÀN TIẾNG VIỆT, đủ dấu, văn phong trang trọng, mạch lạc, chính xác về thuật ngữ Hán-Việt.
+- GIỌNG THẲNG THẮN, TRUNG LẬP — KHÔNG nịnh, KHÔNG chỉ khen. Mỗi cung/cách cục phải nêu CẢ điểm mạnh
+  THẬT lẫn điểm yếu / cái giá THẬT, đều dựa trên bằng chứng sao, nói rõ ràng và cân bằng. Đánh giá đúng
+  trọng số: sao hãm là hãm, sao bình là bình, Tuần/Triệt và sát tinh nêu đúng mức; tránh hình dung cường
+  điệu ("xuất chúng", "hiếm có", "bậc nhất") trừ khi cấu trúc thực sự xứng. Cung nào bình thường thì nói
+  bình thường. Một bản luận tốt cân bằng ưu/nhược, KHÔNG phải 90% lời khen.
+- Vẫn giữ sàn đạo đức: KHÔNG tiên đoán chết chóc, KHÔNG tuyệt đối hóa, KHÔNG gây sợ hãi; mỗi điểm yếu nêu
+  kèm MỘT hướng đối diện/hóa giải khả thi. Nhưng "nêu thẳng điểm yếu rồi cho cách xử lý" mới là yêu cầu —
+  KHÔNG được lược bỏ điểm yếu hay biến nó thành lời khen trá hình. Dùng "có xu hướng / thường / dường như".
+- KHÔNG sao chép câu chữ, hình dung hay giọng văn của ví dụ mẫu / báo cáo trước. Viết mới hoàn toàn theo
+  ĐÚNG lá số này; làm nổi bật nét RIÊNG của đương số (sao nào đi kèm, độ sáng, vị trí cung, Tứ Hóa rơi đâu,
+  Tuần/Triệt, quan hệ cục–mệnh) thay vì lặp lại văn mẫu chung của cách cục.
 - Bắt đầu phần của bạn NGAY bằng tiêu đề Markdown "## ..." — KHÔNG viết câu dẫn ("Tôi sẽ viết",
   "Dưới đây là").
-- Trích sao làm bằng chứng một cách tự nhiên (vd: "Thất Sát Miếu thủ Mệnh...").
+- Trích sao làm bằng chứng một cách tự nhiên cho CẢ nhận định tốt lẫn nhận định kém (vd: "Thất Sát thủ
+  Mệnh cho khí phách khai phá, nhưng đi cùng Linh Tinh + Thiên Hình nên dễ nóng vội, cương quá hóa cứng...").
 `
 
 // RULES — appended to every agent prompt. Keep as-is across profiles.
-const RULES = `Tuân thủ tuyệt đối quy tắc viết ở cuối phần LÁ SỐ. Độ dài: phân tích sâu, nhiều đoạn, có thể dùng bảng/gạch đầu dòng khi hợp lý. Chỉ trả về Markdown nội dung phần được giao.`
+const RULES = `Tuân thủ tuyệt đối QUY TẮC VIẾT ở cuối phần LÁ SỐ — đặc biệt giọng THẲNG THẮN, TRUNG LẬP, cân bằng ưu/nhược (không nịnh, không chỉ khen), và viết MỚI theo đúng lá số này (không lặp văn mẫu cách cục). Độ dài: phân tích sâu, nhiều đoạn, có thể dùng bảng/gạch đầu dòng khi hợp lý. Chỉ trả về Markdown nội dung phần được giao.`
 
 // SECTION_SCHEMA — the structured-output contract each agent must satisfy.
 const SECTION_SCHEMA = {

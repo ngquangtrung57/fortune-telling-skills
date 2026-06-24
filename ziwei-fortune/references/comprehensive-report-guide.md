@@ -18,9 +18,22 @@ It supplements (does not replace) `calculation-rules.md` and `interpretation-gui
    render the 12-palace chart in the traditional grid (see §2) so the user can **confirm
    their data is correct** before reading the interpretation.
 3. **Clickable navigation.** Include an auto Table of Contents (`Mục Lục`) + PDF bookmarks.
-4. **Constructive framing always** — obey the forbidden-expression list in
-   `interpretation-guide.md` §7. No death predictions, no absolutes, no fear language.
-5. **Diacritics discipline (avoid the Tỵ/Tý trap).** When you hand the chart to sub-agents,
+4. **Balanced & frank, not flattering.** Obey the forbidden-expression list in
+   `interpretation-guide.md` §7 (no death predictions, no absolutes, no fear language) — but read
+   that as an ethical floor, **not** a reason to only praise. Follow **`interpretation-guide.md`
+   §6.5**: every palace gets its genuine strength *and* its genuine weakness/cost, stated plainly
+   and neutrally with chart evidence; brightness and Tuần/Triệt/sát stars reported at real weight;
+   no across-the-board "bright future" tone. The overview and the "guesses" section must include
+   real, recognizable shortcomings, not just strengths.
+5. **The example files are FORMAT templates only — never a source of content or voice.**
+   `assets/laso_example.html`, `MEMORY.example.md`, and any prior delivered report exist **only** to
+   show layout, section order, and HTML/grid structure. Do **NOT** copy their sentences, their
+   interpretations, their adjectives, or their writing voice into a new report. Derive every line
+   afresh from **this** chart's actual stars. Two charts that share a cách cục (e.g. two
+   Sát–Phá–Tham charts) must still read differently — actively contrast this individual against the
+   generic archetype (what makes *this* chart specific: which stars are added, brightness, palace
+   positions, Tứ Hóa landing, Tuần/Triệt, cục–mệnh relation), rather than reusing stock archetype prose.
+6. **Diacritics discipline (avoid the Tỵ/Tý trap).** When you hand the chart to sub-agents,
    write the 12 branches with FULL Vietnamese diacritics — never bare ASCII. `Ty` is ambiguous
    between **Tỵ** (Snake) and **Tý** (Rat), two *different* palaces; agents will guess wrong and
    misplace Mệnh. Same care for Ngọ, Dậu, Sửu, Dần, etc. After assembling, grep the draft for
@@ -61,7 +74,7 @@ bản mệnh nạp âm, ngũ hành cục, mệnh chủ / thân chủ, vị trí 
 **STEP 3 — Run the multi-agent Workflow ("ultracode") — 17 agents.**
 Fan out the writing into **17 agents = 9 life-domain agents + 5 time-span agents + 3 synthesis
 agents**. Each agent receives the FULL chart **with FULL Vietnamese diacritics** (never bare ASCII
-branch names — see the Tỵ/Tý trap in §0 rule 5), the `interpretation-guide.md` rules, and the
+branch names — see the Tỵ/Tý trap in §0 rule 6), the `interpretation-guide.md` rules, and the
 Vietnamese-output rule (§0 rule 1). Each agent returns Markdown that **starts at a `##` heading**.
 Use `references/workflow-template.js` as the canonical, parameterized script.
 

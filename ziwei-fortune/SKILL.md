@@ -166,7 +166,9 @@ Load [references/interpretation-guide.md](references/interpretation-guide.md) an
 >    delivered MD / HTML / PDF must be entirely Vietnamese).
 > 2. **Open by showing the chart as the standard 12-palace grid (not JSON)** so the user can
 >    verify their birth info (template in `assets/laso_example.html`; the `.laso` style class
->    lives in `scripts/build_report.py`).
+>    lives in `scripts/build_report.py`). **The example file is a FORMAT/layout template only** —
+>    copy its structure, never its (fictional) content, wording, or writing voice; derive every
+>    line from this chart's real stars (see `comprehensive-report-guide.md` §0 rule 5).
 > 3. Fixed structure: cover → `Mục Lục` (clickable TOC) → standard chart → overview (Tổng Quan)
 >    → guesses (Những Điều Đoán) → 12-palace detail → timing (Đại Vận / Lưu Niên / 5-year /
 >    10-year / mid-late life) → strategy.
@@ -317,7 +319,12 @@ By default use the **palace-narrative** style — unfold by palace, balancing pr
 - Open with "Chính tinh cung Mệnh là XX, tọa cung XX" to establish palace positioning.
 - Star-combination descriptions emphasize the cross of star natures ("Tử Vi Thiên Phủ đồng cung, cách đế khố, vững vàng mà có sức lãnh đạo").
 - Refer with "cung này" / "sao này" to convey the professional feel within the Đẩu Số system.
-- Present both positive and negative traits constructively ("Hóa Kỵ nhập Tài Bạch, nên thủ hơn tiến, hợp lý tài ổn định hơn là đầu tư mạo hiểm").
+- **Be frank and neutral, not flattering.** For every palace give the genuine strength **and** the
+  genuine weakness/cost, both with chart evidence ("Hóa Kỵ nhập Tài Bạch, nên thủ hơn tiến, hợp lý
+  tài ổn định hơn là đầu tư mạo hiểm"). Report brightness, Tuần/Triệt and sát stars at real weight;
+  do not soften a real downside into a compliment or skip it; avoid blanket praise and superlatives.
+  Constructive framing means *naming the weakness, then giving a way to work with it* — not omitting
+  it. See **`references/interpretation-guide.md` §6.5** for the full balance rule.
 - Use "nên / không nên" instead of "phải / không được".
 
 **Forbidden-expression list:**
